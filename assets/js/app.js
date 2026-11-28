@@ -343,7 +343,7 @@ function aboutHTML(){
 function viewAbout(){ app.innerHTML=crumbs('<span>›</span><span>عن نسخة الكتاب التفاعلي</span>')+'<div class="wrap"><h1 class="pg-t">عن نسخة الكتاب التفاعلي</h1>'+aboutHTML()+'</div>'; }
 
 var FOOTFULL='<div class="wrap foot-in"><img src="assets/img/logo.png" alt="" class="flogo"><div><b>عن نسخة الكتاب التفاعلي:</b> وزارة التربية – منطقة حولي التعليمية – «ثانوية سلوى - نظام المسارات» – إعداد المعلمة: أ. بروج م. شعيب<br><b>عن الكتاب:</b> '+BOOK.title+' ('+BOOK.course+') – تأليف: '+BOOK.authors.join("، ")+'</div></div>';
-function setFoot(){var h=(location.hash||"#/").slice(2).split("/")[0];$("#foot").innerHTML=(h===""||h==="about")?FOOTFULL:'<div class="wrap foot-in slim"><img src="assets/img/logo.png" alt="" class="flogo"><span>منهج المسارات</span><span>إعداد أ. بروج م. شعيب</span></div>'}
+function setFoot(){var h=(location.hash||"#/").slice(2).split("/")[0];$("#foot").innerHTML=(h===""||h==="about")?FOOTFULL:'<div class="wrap foot-in slim"><img src="assets/img/logo.png" alt="" class="flogo"><span>نظام المسارات</span><span>إعداد أ. بروج م. شعيب</span></div>'}
 setFoot();
 window.signSVG=signSVG; window.TRF={ar:ar, shuffle:shuffle, lessonById:lessonById, ICONS:ICONS, render:render};
 render();
